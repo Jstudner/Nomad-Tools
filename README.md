@@ -369,5 +369,6 @@ you, but if you want to make one by hand:
 
 ## License
 
-Same as Nomad itself: [CC BY-NC-SA 4.0](LICENSE.md). Free to use, change and share for
-non-commercial use, as long as you give credit and share it the same way.
+Same as Nomad itself: [GPL-3.0](LICENSE). Build it, change it, sell it, as long as you share the
+source with whoever gets it and give your version its own name. The Jcorp and Nomad names and
+logos aren't covered.
